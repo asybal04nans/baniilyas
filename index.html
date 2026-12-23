@@ -488,13 +488,9 @@ main {
    <button data-page="ziarah">Ziarah &amp; Pesantren se-Jawa</button>
    <button data-page="umkm">UMKM Kulawarga</button>
    <button data-page="library">Perpustakaan Digital</button>
-   <button data-page="calendar">Kalender Bani Ilyas</button>
-   <button data-page="donasi">Donasi Keluarga</button>
-   <button data-page="haul">Iuran Haul Mama Odi</button>
    <button data-page="guide">Kode Silsilah</button>
    <button data-page="hubungan">Kalkulator Nasab</button>
    <button data-page="waris">Kalkulator Waris</button>
-   <button data-page="zis">Zakat, Infaq &amp; Shodaqoh</button>
    <button data-page="surat">Surat-Surat Pilihan dan Tahlil</button>
    <button data-page="kartu">Kartu Bani Ilyas</button>
    <button data-page="ngaji">Ngaji Al-Qur’an</button>
@@ -549,7 +545,7 @@ main {
   <div class="stat"><strong>2</strong><span>Jalur rumah tangga</span></div>
   <div class="stat"><strong id="statLine">BI-0</strong><span>Runtuyan turunan</span></div>
  </div>
-<div class="panel unduh-app" id="unduhApp"><img src="icons/logo.png" alt="" width="84" height="84"><div class="ua-isi"><h3>Aplikasi Bani Ilyas untuk Android</h3><p>Buka silsilah, kalender, UMKM, kalkulator waris dan tahlil langsung dari layar utama HP.</p><div class="ua-aksi"><a class="ua-btn" href="BaniIlyas.apk" download="BaniIlyas.apk">Unduh Aplikasi (APK)</a><a class="ua-cara" href="?pasang">Cara memasang</a></div><small>Setelah terunduh, ketuk berkasnya lalu pilih <b>Pasang</b>. Jika diminta izin, pilih <b>Izinkan</b>.</small></div></div>
+<div class="panel unduh-app" id="unduhApp"><img src="icons/logo.png" alt="" width="84" height="84"><div class="ua-isi"><h3>Aplikasi Bani Ilyas untuk Android</h3><p>Buka silsilah, UMKM, kalkulator waris dan tahlil langsung dari layar utama HP.</p><div class="ua-aksi"><a class="ua-btn" href="BaniIlyas.apk" download="BaniIlyas.apk">Unduh Aplikasi (APK)</a><a class="ua-cara" href="?pasang">Cara memasang</a></div><small>Setelah terunduh, ketuk berkasnya lalu pilih <b>Pasang</b>. Jika diminta izin, pilih <b>Izinkan</b>.</small></div></div>
  <div class="panel" id="sorotan" style="display:none" aria-label="Sorotan">
   <div class="panelhead"><h3>✨ Sorotan</h3><small class="note" style="margin:0">Yang terbaru dari keluarga besar</small></div>
   <div class="sorot-grid">
@@ -1082,59 +1078,7 @@ main {
  </div>
  <div class="panel"><p class="note"><b>Penting:</b> ini alat bantu hitungan awal, bukan fatwa dan bukan putusan pengadilan. Pembagian sebenarnya perlu musyawarah keluarga serta pertanyaan kepada ulama atau Pengadilan Agama, terutama bila ada anak angkat, ahli waris berbeda agama, pembunuhan, hilang/mafqud, kandungan, atau kakek bersama saudara. Pengadilan Agama di Indonesia memakai Kompilasi Hukum Islam (KHI) yang pada beberapa hal berbeda dari kitab fikih Syafi'i, sehingga hasil di pengadilan bisa berbeda dari hitungan ini.</p></div>
 </section>
-<section id="zis" class="hidden">
- <div class="hero"><div><h2>Zakat, Infaq &amp; Shodaqoh</h2><p>Hitung zakat Anda, pelajari ketentuannya menurut mazhab Syafi'i, lalu konfirmasikan penyalurannya agar tercatat rapi oleh pengurus.</p></div><span class="pill">PEDULI &amp; BERBAGI</span></div>
- <div class="panel">
-  <h3>Kalkulator Zakat</h3>
-  <div class="formgrid" style="margin-top:10px">
-   <div class="field"><label for="zkJenis">Jenis zakat</label><select id="zkJenis"><option value="maal">Zakat Maal (tabungan, uang, deposito)</option><option value="penghasilan">Zakat Penghasilan (gaji, honor, profesi)</option><option value="emas">Zakat Emas &amp; Perak</option><option value="dagang">Zakat Perdagangan</option><option value="tani">Zakat Pertanian</option><option value="fitrah">Zakat Fitrah</option></select></div>
-   <div class="field" id="zkEmasBox"><label for="zkEmas">Harga emas per gram (Rp)</label><input id="zkEmas" inputmode="numeric" placeholder="Isi harga emas hari ini"><small class="note" id="zkEmasInfo"></small></div>
-  </div>
-  <div id="zkForm" class="formgrid" style="margin-top:6px"></div>
-  <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px"><button class="primary" id="zkHitung" type="button">Hitung Zakat</button></div>
-  <div class="result hidden" id="zkMsg" role="status"></div>
-  <div id="zkHasil"></div>
- </div>
- <div class="panel">
-  <h3>Kenali Zakat, Infaq &amp; Shodaqoh</h3>
-  <details class="ws-det" open><summary>Apa bedanya?</summary>
-   <p><b>Zakat</b> adalah kewajiban mengeluarkan sebagian harta tertentu yang telah mencapai nisab dan haul, diberikan kepada golongan yang berhak. Zakat termasuk rukun Islam (hadis Ibnu Umar ra., riwayat al-Bukhari dan Muslim) dan diperintahkan bersama shalat dalam banyak ayat, antara lain QS. al-Baqarah ayat 43.</p>
-   <p><b>Infaq</b> adalah mengeluarkan harta untuk kebaikan, tanpa batas nisab, waktu, atau penerima tertentu. <b>Shodaqoh</b> maknanya lebih luas: segala kebaikan yang dilakukan karena Allah, termasuk yang bukan harta, seperti senyum yang tulus kepada saudara.</p>
-   <p>Infaq dan shodaqoh hukumnya sunnah. Bila hartanya belum mencapai nisab, tetap dianjurkan berinfaq dan bersedekah sesuai kemampuan.</p>
-  </details>
-  <details class="ws-det"><summary>Delapan golongan penerima zakat (asnaf)</summary>
-   <p>Allah SWT menyebutkannya dalam QS. at-Taubah ayat 60:</p>
-   <ol class="zk-asnaf"><li><b>Fakir</b>: hampir tidak punya harta dan penghasilan.</li><li><b>Miskin</b>: punya penghasilan, tetapi tidak mencukupi kebutuhan pokok.</li><li><b>Amil</b>: pengurus zakat yang ditunjuk untuk mengumpulkan dan membagikan.</li><li><b>Muallaf</b>: orang yang baru masuk Islam atau perlu dikuatkan hatinya.</li><li><b>Riqab</b>: hamba sahaya yang ingin memerdekakan diri.</li><li><b>Gharim</b>: orang yang berutang untuk kebutuhan yang dibolehkan dan tidak mampu membayar.</li><li><b>Fi sabilillah</b>: orang yang berjuang di jalan Allah.</li><li><b>Ibnu sabil</b>: musafir yang kehabisan bekal dalam perjalanan.</li></ol>
-   <p class="note">Menurut mazhab Syafi'i, zakat tidak boleh diberikan kepada keluarga Nabi (Bani Hasyim dan Bani Muthalib), kepada orang yang wajib dinafkahi oleh pemberi zakat, dan kepada orang kafir. Silakan tanyakan kepada guru bila ada keraguan dalam penyaluran.</p>
-  </details>
-  <details class="ws-det"><summary>Nisab dan haul</summary>
-   <p><b>Nisab</b> adalah batas minimal harta yang wajib dizakati: emas 85 gram, perak 595 gram, uang dan harta dagang yang nilainya setara 85 gram emas, serta hasil panen 5 wasaq (sekitar 653 kg gabah kering giling). <b>Haul</b> adalah kepemilikan selama satu tahun hijriah; zakat pertanian tidak menunggu haul, melainkan setiap kali panen.</p>
-   <p class="note">Angka nisab di kalkulator ini memakai ukuran yang lazim di Indonesia. Harga emas, perak, dan beras diisi sesuai harga hari ini atau diperbarui oleh pengurus.</p>
-  </details>
- </div>
- <div class="panel" id="zisRek" style="display:none"><h3>Rekening Zakat, Infaq &amp; Shodaqoh</h3><div class="note" id="zisRekIsi"></div></div>
- <div class="panel">
-  <h3>Konfirmasi Pembayaran</h3>
-  <p class="note">Sudah menyalurkan zakat, infaq, atau shodaqoh melalui pengurus? Catat di sini agar dikonfirmasi pengurus. Di web hanya nama yang tampil (tanpa nominal), dan setelah diverifikasi pengurus akan mengirimkan laporannya ke nomor WhatsApp Anda.</p>
-  <div class="formgrid" style="margin-top:10px">
-   <div class="field"><label for="zsKind">Jenis</label><select id="zsKind"><option value="zakat-maal">Zakat Maal</option><option value="zakat-penghasilan">Zakat Penghasilan</option><option value="zakat-emas">Zakat Emas &amp; Perak</option><option value="zakat-perdagangan">Zakat Perdagangan</option><option value="zakat-pertanian">Zakat Pertanian</option><option value="zakat-fitrah">Zakat Fitrah</option><option value="infaq">Infaq</option><option value="shodaqoh">Shodaqoh</option></select></div>
-   <div class="field"><label for="zsAmount">Nominal (Rp)</label><input id="zsAmount" inputmode="numeric" placeholder="Contoh: 250.000"></div>
-   <div class="field"><label for="zsDate">Tanggal</label><input id="zsDate" type="date"></div>
-   <div class="field"><label for="zsMethod">Cara pembayaran</label><input id="zsMethod" maxlength="40" placeholder="Transfer / tunai"></div>
-   <div class="field" style="grid-column:1/-1"><label for="zsNote">Keterangan (opsional)</label><input id="zsNote" maxlength="300" placeholder="Misalnya: zakat fitrah 4 jiwa"></div>
-   <div class="field"><label for="zsNama">Nama yang ditampilkan di web</label><input id="zsNama" placeholder="Boleh ditulis Hamba Allah atau nama Anda"></div>
-   <div class="field"><label for="zsWa">Nomor WhatsApp untuk menerima laporan (tidak tampil di web)</label><input id="zsWa" inputmode="tel" placeholder="08xxxxxxxxxx"></div>
-  </div>
-  <button class="primary" id="zsKirim" type="button" style="margin-top:12px">Kirim Konfirmasi</button>
-  <div class="result hidden" id="zsMsg" role="status"></div>
- </div>
- <div class="panel">
-  <div class="panelhead"><h3>Jazakumullahu Khairan</h3><span class="pill">TERVERIFIKASI</span></div>
-  <p class="note">Terima kasih kepada yang telah berzakat, berinfaq, dan bershodaqoh melalui pengurus. Semoga Allah menerima amal ibadah dan memberkahi harta mereka.</p>
-  <div id="zisDaftar" class="zk-nama"><p class="note">Memuat...</p></div>
-  <div id="zisSalur" style="display:none"><h4 class="ws-h4">Laporan penyaluran</h4><div class="note" id="zisSalurIsi"></div></div>
- </div>
-</section>
+
 <section id="surat" class="hidden">
  <div class="hero"><div><h2>Surat-Surat Pilihan dan Tahlil</h2><p>Surat-surat yang biasa dibaca dalam majelis, seperti Yasin, Al-Waqi'ah, Al-Mulk, dan Ar-Rahman, serta susunan tahlil beserta doanya. Tampil dengan huruf Arab, latin, dan terjemah.</p></div><span class="pill">MAJMU'</span></div>
  <div class="panel">
@@ -1190,118 +1134,11 @@ main {
  </div>
 </section>
 
-<section id="calendar" class="hidden">
- <div class="hero"><div><h2>Kalender Bani Ilyas</h2><p>Kalender kegiatan, haul, silaturahmi, pengajian, agenda keluarga, dan penanggalan penting Bani Ilyas.</p></div><span class="pill">KALENDER KULAWARGA</span></div>
- <div class="panel">
-  <div class="panelhead"><button class="secondary" id="prevMonth">‹ Bulan Sebelumnya</button><h3 id="calendarTitle">Kalender</h3><button class="secondary" id="nextMonth">Bulan Berikutnya ›</button></div>
-  <div id="calendarGrid" class="calendar-grid"></div>
-  <div id="calendarEvents" class="note">Pilih tanggal untuk melihat agenda keluarga.</div>
-  <div class="note">Kalender online akan memuat agenda yang telah disahkan admin. Tanggal Hijriah dan hari besar Islam perlu disinkronkan dengan sumber kalender resmi yang dipilih keluarga.</div>
- </div>
- <div class="panel">
-  <h3>Kalender Bani Ilyas Versi Cetak</h3>
-  <p class="note">Untuk memperoleh kalender cetak dalam bentuk PDF berdesain khusus, silakan ajukan permintaan kepada admin keluarga.</p>
-  <div class="formgrid">
-   <div class="field"><label>Nama pemohon</label><input id="calName" placeholder="Nama lengkap"></div>
-   <div class="field"><label>Nomor WhatsApp</label><input id="calPhone" placeholder="08xxxxxxxxxx"></div>
-   <div class="field"><label>Tahun kalender</label><input id="calYear" type="number" value="2027"></div>
-   <div class="field"><label>Jenis kalender</label><select id="calType"><option>Kalender dinding</option><option>Kalender meja</option><option>Kalender kegiatan keluarga</option></select></div>
-  </div>
-  <button class="primary" id="requestCalendar" style="margin-top:14px">Minta PDF Kalender kepada Admin</button>
- </div>
-</section>
 
-<section id="donasi" class="hidden">
- <div class="hero"><div><h2>Donasi Keluarga Bani Ilyas</h2><p>Wadah gotong royong keluarga untuk membantu biaya pendidikan dan kebutuhan santri dari keturunan Bani Ilyas serta santunan bagi keturunan Bani Ilyas yang sedang sakit.</p></div><span class="pill">PEDULI & BERBAGI</span></div>
- <div class="stats">
-  <div class="stat"><strong>01</strong><span>Santunan biaya santri</span></div>
-  <div class="stat"><strong>02</strong><span>Santunan keluarga yang sakit</span></div>
-  <div class="stat"><strong>100%</strong><span>Penggunaan dana untuk tujuan sosial sesuai tata kelola yang disepakati</span></div>
- </div>
- <div class="hosting-donation-card" role="region" aria-label="Rekening donasi operasional hosting website">
-  <h3>Donasi Operasional Hosting Website</h3>
-  <p class="hosting-purpose">Donasi operasional website merupakan partisipasi sukarela keluarga untuk membantu biaya <strong>hosting/server</strong> (agar website dan data dapat diakses secara daring), perpanjangan domain bila diperlukan, pencadangan data, keamanan, perbaikan gangguan, pembaruan fitur, serta pemeliharaan teknis website Keluarga Besar Seweu Siwi Bani Ilyas Limbangan. Donasi <strong>tidak memiliki nominal minimum atau tarif tetap</strong>; keluarga dapat berdonasi sesuai kemampuan. Donasi bukan biaya pembelian data nasab. Unduhan Rundayan Nasab pribadi gratis dan dapat dilakukan berkali-kali. Setiap anggota memperoleh satu kali unduhan gratis untuk Kartu Bani Ilyas; bila kesempatan itu sudah digunakan, permohonan unduh ulang dilakukan dengan donasi sukarela dan menghubungi Admin untuk verifikasi serta persetujuan. <strong>Superadmin dikecualikan dari batas unduhan dan dapat mengunduh berulang kali untuk keperluan pengelolaan website.</strong></p>
-  <div class="note" id="hostingBankInfo">Informasi rekening donasi belum diumumkan. Silakan menunggu pengumuman resmi dari Admin.</div>
- </div>
- <div class="panel">
-  <h3>Informasi Pengelola Donasi</h3>
-  <p><b>R. Nanan Mutoharul Janan bin K.H. Memed Mahmudin</b></p>
-  <p class="note">Narahubung admin donasi: <b>082117034277</b></p>
-  <a class="donate-link" href="https://wa.me/6282117034277" target="_blank" rel="noopener">Hubungi Admin Donasi melalui WhatsApp</a>
- </div>
- <div class="panel">
-  <h3>Formulir Donasi</h3>
-  <p class="note">Isi data donatur. Setelah transaksi dan nominal donasi diverifikasi, sistem resmi akan mengirimkan invoice/kwitansi ke WhatsApp donatur dan pemberitahuan kepada admin.</p>
-  <div class="formgrid" style="margin-top:14px">
-   <div class="field"><label>Nama lengkap donatur</label><input id="dName" placeholder="Nama lengkap"></div>
-   <div class="field"><label>Nomor WhatsApp donatur</label><input id="dPhone" placeholder="08xxxxxxxxxx"></div>
-   <div class="field"><label>Nominal donasi (Rp)</label><input id="dAmount" type="number" min="1000" placeholder="Contoh 100000"></div>
-   <div class="field"><label>Peruntukan donasi</label><select id="dPurpose"><option>Untuk program santunan santri</option><option>Untuk santunan keluarga yang sakit</option><option>Donasi umum / sesuai kebutuhan prioritas</option></select></div>
-   <div class="field" style="grid-column:1/-1"><label>Pesan (opsional)</label><input id="dNote" placeholder="Doa atau keterangan tambahan"></div>
-  </div>
-  <button class="primary" id="createDonation" style="margin-top:14px">Buat Rincian Donasi</button>
-  <div id="donationResult" class="result hidden"></div>
-  <div id="donationActions" class="pesantren-actions hidden"></div>
-  <p class="note">Penting: versi prototipe belum menerima pembayaran, belum memverifikasi transfer, dan belum mengirim WhatsApp otomatis. Tombol WhatsApp hanya menyiapkan pesan untuk dikirim secara manual. Pengiriman invoice otomatis memerlukan payment gateway, backend, dan integrasi WhatsApp Business API.</p>
- </div>
-</section>
 
-<section id="haul" class="hidden">
- <div class="hero"><div><h2>Iuran Haul KH. R. Muhamad Ilyas (Mama Odi)</h2><p>Wadah partisipasi anak incu Bani Ilyas untuk mendukung penyelenggaraan Haul. Catatan yang berstatus terverifikasi menunjukkan iuran yang telah dikonfirmasi masuk oleh bendahara.</p></div><span class="pill">GOTONG ROYONG KULAWARGA</span></div>
- <div class="panel">
-  <h3>Ringkasan Iuran Haul</h3>
-  <p class="haul-intro">Jumlah pada kotak “Sudah diterima bendahara” hanya dihitung dari laporan yang telah diverifikasi admin/bendahara. Laporan yang belum diperiksa ditampilkan terpisah dan belum dihitung sebagai dana masuk.</p>
-  <div class="haul-stats">
-   <div class="haul-stat"><strong id="haulVerifiedTotal">Rp0</strong><span>Total iuran terverifikasi masuk rekening bendahara</span></div>
-   <div class="haul-stat"><strong id="haulVerifiedCount">0</strong><span>Transaksi terverifikasi</span></div>
-   <div class="haul-stat"><strong id="haulPendingTotal">Rp0</strong><span>Total laporan menunggu verifikasi</span></div>
-   <div class="haul-stat"><strong id="haulPendingCount">0</strong><span>Laporan menunggu verifikasi</span></div>
-  </div>
-  <div class="note" id="haulBankInfo" aria-live="polite">Informasi bendahara dan rekening Haul belum diumumkan. Silakan menunggu pengumuman resmi panitia Haul tahun berjalan.</div>
- </div>
- <div class="panel">
-  <h3>Formulir Laporan Iuran Haul</h3>
-  <p class="note">Setelah melakukan transfer, isi formulir berikut. Laporan akan berstatus <b>Menunggu Verifikasi</b> sampai bendahara memastikan dana benar-benar diterima.</p>
-  <div class="haul-grid">
-   <div class="field"><label for="haulName">Nama penyetor</label><input id="haulName" placeholder="Nama lengkap"></div>
-   <div class="field" style="display:none"><label for="haulCode">Kode silsilah (wajib untuk pencatatan hak unduh)</label><input id="haulCode" placeholder="Contoh BI-2.01.03"></div>
-   <div class="field"><label for="haulAmount">Nominal iuran (Rp)</label><input id="haulAmount" type="number" min="1" step="1000" placeholder="Contoh 100000"></div>
-   <div class="field"><label for="haulDate">Tanggal transfer</label><input id="haulDate" type="date"></div>
-   <div class="field"><label for="haulMethod">Metode pembayaran</label><select id="haulMethod"><option value="Transfer bank">Transfer bank</option><option value="Setor tunai ke bendahara">Setor tunai ke bendahara</option><option value="QRIS">QRIS</option><option value="Lainnya">Lainnya</option></select></div>
-   <div class="field"><label for="haulProof">Nama file bukti transfer (opsional)</label><input id="haulProof" type="text" placeholder="Contoh bukti-transfer.jpg"></div>
-   <div class="field" style="grid-column:1/-1"><label for="haulNote">Catatan (opsional)</label><textarea id="haulNote" placeholder="Keterangan tambahan, misalnya iuran keluarga/rombongan"></textarea></div>
-  </div>
-  <button class="primary" id="submitHaulContribution" style="margin-top:14px">Kirim Laporan Iuran</button>
-  <div class="result hidden" id="haulSubmitMessage" style="margin-top:12px"></div>
- </div>
- <div class="panel">
-  <h3>Log Iuran Haul</h3>
-  <p class="note">Log ini menampilkan laporan dan status verifikasinya. Nama penyetor dapat ditampilkan kepada pengelola; untuk publikasi umum sebaiknya gunakan rekap agregat atau samarkan identitas sesuai persetujuan penyetor.</p>
-  <div id="haulPublicLog" class="media-empty">Belum ada laporan iuran.</div>
-  <button class="secondary" type="button" id="refreshHaulLog" style="margin-top:10px">Muat Ulang Log</button>
- </div>
- <div class="haul-admin">
-  <h3>Panel Bendahara / Admin Haul</h3>
-  <p class="note">Admin memeriksa mutasi rekening atau bukti setor sebelum mengubah status menjadi “Sudah diterima bendahara”. Hanya transaksi terverifikasi yang menambah total dana masuk.</p>
-  <div class="haul-actions"><button class="secondary" id="haulAdminLogin" type="button">Masuk Admin/Bendahara</button><button class="secondary hidden" id="haulAdminLogout" type="button">Keluar Admin</button><button class="secondary" id="exportHaulCsv" type="button">Unduh Log CSV</button></div>
-  <p class="note" id="haulAdminStatus">Mode Admin: tidak aktif</p>
-  <div id="haulTreasurerSettings" class="panel hidden" style="margin:12px 0;background:#fffaf0">
-   <h3>Pengaturan Bendahara dan Rekening Haul</h3>
-   <p class="note">Kosong secara default. Admin dapat mengisi atau mengganti data sesuai susunan panitia setiap tahun. Informasi yang disimpan akan ditampilkan pada kotak informasi rekening untuk anggota.</p>
-   <div class="haul-grid">
-    <div class="field"><label for="haulCommitteeYear">Tahun / periode kepanitiaan</label><input id="haulCommitteeYear" type="text" placeholder="Contoh: Haul 2027"></div>
-    <div class="field"><label for="haulTreasurerName">Nama bendahara</label><input id="haulTreasurerName" type="text" placeholder="Diisi oleh admin"></div>
-    <div class="field"><label for="haulBankName">Nama bank</label><input id="haulBankName" type="text" placeholder="Diisi oleh admin"></div>
-    <div class="field"><label for="haulAccountNumber">Nomor rekening</label><input id="haulAccountNumber" type="text" inputmode="numeric" placeholder="Diisi oleh admin"></div>
-    <div class="field" style="grid-column:1/-1"><label for="haulAccountHolder">Atas nama rekening (opsional)</label><input id="haulAccountHolder" type="text" placeholder="Diisi oleh admin bila diperlukan"></div>
-   </div>
-   <div class="haul-actions" style="margin-top:12px"><button class="primary" id="saveHaulTreasurer" type="button">Simpan Informasi Bendahara</button><button class="secondary" id="clearHaulTreasurer" type="button">Kosongkan Informasi</button></div>
-   <div class="result hidden" id="haulTreasurerMessage" style="margin-top:10px"></div>
-  </div>
-  <div id="haulAdminTable" class="media-empty">Masuk sebagai admin/bendahara untuk memverifikasi laporan.</div>
- </div>
- <p class="haul-disclaimer"><b>Catatan teknis:</b> ini prototipe lokal. Data tersimpan di browser/perangkat yang digunakan, belum tersinkron ke bendahara atau perangkat lain. Untuk rekap resmi lintas keluarga diperlukan database/server terpusat, login admin yang aman, serta pencadangan. PIN lokal di prototipe bukan pengamanan produksi.</p>
-</section>
+
+
+
 
 
 <section id="kartu" class="hidden">
@@ -1465,70 +1302,12 @@ window.PancakakiDownloadGate = {
 </script>
 
 
-<script>
-/* Prototipe pencatatan iuran Haul: penyimpanan lokal, verifikasi manual bendahara. */
-(function(){
- const KEY='pancakaki_bani_ilyas_haul_contributions_v1';
- const ADMIN_PIN='BI-ADMIN-2026';
- const $=id=>document.getElementById(id);
- let admin=false;
- const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- const money=n=>'Rp'+new Intl.NumberFormat('id-ID').format(Number(n)||0);
- const get=()=>{try{const a=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(a)?a:[]}catch(e){return []}};
- const set=a=>localStorage.setItem(KEY,JSON.stringify(a));
- const TREASURER_KEY='pancakaki_bani_ilyas_haul_treasurer_v1';
- const getTreasurer=()=>{try{return JSON.parse(localStorage.getItem(TREASURER_KEY)||'{}')||{}}catch(e){return {}}};
- const setTreasurer=data=>localStorage.setItem(TREASURER_KEY,JSON.stringify(data));
- function renderTreasurer(){
-  const t=getTreasurer(),box=$('haulBankInfo');
-  const hasInfo=Boolean((t.name||'').trim()||(t.bank||'').trim()||(t.account||'').trim());
-  if(!hasInfo){box.textContent='Informasi bendahara dan rekening Haul belum diumumkan. Silakan menunggu pengumuman resmi panitia Haul tahun berjalan.';return;}
-  box.innerHTML='<b>Informasi Rekening Iuran Haul</b>'+(t.year?'<br>Periode: '+esc(t.year):'')+(t.name?'<br>Bendahara: '+esc(t.name):'')+(t.bank?'<br>Bank: '+esc(t.bank):'')+(t.account?'<br>Nomor rekening: <b>'+esc(t.account)+'</b>':'')+(t.holder?'<br>Atas nama: '+esc(t.holder):'')+'<br><small>Pastikan data ini sesuai pengumuman resmi panitia Haul tahun berjalan.</small>';
- }
- function fillTreasurerForm(){const t=getTreasurer();$('haulCommitteeYear').value=t.year||'';$('haulTreasurerName').value=t.name||'';$('haulBankName').value=t.bank||'';$('haulAccountNumber').value=t.account||'';$('haulAccountHolder').value=t.holder||'';}
- function stats(rows){
-  const verified=rows.filter(x=>x.status==='verified'),pending=rows.filter(x=>x.status!=='verified');
-  $('haulVerifiedTotal').textContent=money(verified.reduce((a,x)=>a+Number(x.amount||0),0));
-  $('haulVerifiedCount').textContent=verified.length;
-  $('haulPendingTotal').textContent=money(pending.reduce((a,x)=>a+Number(x.amount||0),0));
-  $('haulPendingCount').textContent=pending.length;
- }
- function render(){
-  const rows=get().sort((a,b)=>b.createdAt-a.createdAt);stats(rows);renderTreasurer();
-  const log=$('haulPublicLog');
-  if(!rows.length) log.innerHTML='<div class="media-empty">Belum ada laporan iuran Haul.</div>';
-  else log.innerHTML='<div class="haul-table-wrap"><table class="haul-table"><thead><tr><th>Tanggal laporan</th><th>Nama penyetor</th><th>Kode</th><th>Nominal</th><th>Status</th></tr></thead><tbody>'+rows.map(x=>`<tr><td>${esc(x.date||'-')}</td><td>${esc(x.name)}</td><td>${esc(x.code||'-')}</td><td>${money(x.amount)}</td><td><span class="haul-pill ${x.status==='verified'?'verified':''}">${x.status==='verified'?'Sudah diterima bendahara':'Menunggu verifikasi'}</span></td></tr>`).join('')+'</tbody></table></div>';
-  const adminTable=$('haulAdminTable');
-  if(!admin){adminTable.innerHTML='Masuk sebagai admin/bendahara untuk memverifikasi laporan.';return;}
-  if(!rows.length){adminTable.innerHTML='Belum ada laporan untuk diperiksa.';return;}
-  adminTable.innerHTML='<div class="haul-table-wrap"><table class="haul-table"><thead><tr><th>Pelapor</th><th>Nominal</th><th>Tanggal transfer</th><th>Metode</th><th>Bukti (nama file)</th><th>Catatan</th><th>Status / tindakan</th></tr></thead><tbody>'+rows.map(x=>`<tr><td><b>${esc(x.name)}</b><br>${esc(x.code||'-')}</td><td>${money(x.amount)}</td><td>${esc(x.date||'-')}</td><td>${esc(x.method||'-')}</td><td>${esc(x.proof||'-')}</td><td>${esc(x.note||'-')}</td><td><span class="haul-pill ${x.status==='verified'?'verified':''}">${x.status==='verified'?'Terverifikasi':'Menunggu'}</span><div class="haul-actions" style="margin-top:7px">${x.status!=='verified'?`<button class="primary" type="button" data-haul-verify="${esc(x.id)}">Konfirmasi diterima</button>`:''}<button class="secondary" type="button" data-haul-delete="${esc(x.id)}">Hapus</button></div></td></tr>`).join('')+'</tbody></table></div>';
- }
- $('submitHaulContribution')?.addEventListener('click',()=>{
-  const name=$('haulName').value.trim(),amount=Number($('haulAmount').value),date=$('haulDate').value;
-  const msg=$('haulSubmitMessage');msg.classList.remove('hidden');
-  if(!name||!Number.isFinite(amount)||amount<=0||!date){msg.textContent='Lengkapi nama penyetor, nominal iuran, dan tanggal transfer.';return;}
-  const row={id:'H-'+Date.now().toString(36).toUpperCase(),name,code:$('haulCode').value.trim(),amount:Math.round(amount),date,method:$('haulMethod').value,proof:$('haulProof').value.trim(),note:$('haulNote').value.trim(),status:'pending',createdAt:Date.now()};
-  try{const rows=get();rows.push(row);set(rows);msg.textContent='Laporan iuran berhasil dicatat pada browser ini. Status: Menunggu Verifikasi. Dana belum dihitung sebagai uang masuk sampai bendahara mengonfirmasi penerimaan.';['haulName','haulCode','haulAmount','haulDate','haulProof','haulNote'].forEach(id=>$(id).value='');render();}
-  catch(e){msg.textContent='Laporan gagal disimpan. Penyimpanan browser mungkin penuh.';}
- });
- $('haulAdminLogin')?.addEventListener('click',()=>{const pin=prompt('Masukkan PIN admin/bendahara lokal:');if(pin===ADMIN_PIN){admin=true;$('haulAdminLogin').classList.add('hidden');$('haulAdminLogout').classList.remove('hidden');$('haulAdminStatus').textContent='Mode Admin/Bendahara aktif pada perangkat ini.';$('haulTreasurerSettings').classList.remove('hidden');fillTreasurerForm();render();}else if(pin!==null)alert('PIN tidak sesuai.');});
- $('haulAdminLogout')?.addEventListener('click',()=>{admin=false;$('haulAdminLogin').classList.remove('hidden');$('haulAdminLogout').classList.add('hidden');$('haulAdminStatus').textContent='Mode Admin: tidak aktif';$('haulTreasurerSettings').classList.add('hidden');render();});
- $('saveHaulTreasurer')?.addEventListener('click',()=>{if(!admin)return;const data={year:$('haulCommitteeYear').value.trim(),name:$('haulTreasurerName').value.trim(),bank:$('haulBankName').value.trim(),account:$('haulAccountNumber').value.trim(),holder:$('haulAccountHolder').value.trim(),updatedAt:Date.now()};const msg=$('haulTreasurerMessage');msg.classList.remove('hidden');if(!data.name&&!data.bank&&!data.account){msg.textContent='Isi minimal nama bendahara, nama bank, atau nomor rekening. Untuk tetap mengosongkan, gunakan tombol Kosongkan Informasi.';return;}try{setTreasurer(data);msg.textContent='Informasi bendahara dan rekening berhasil disimpan pada browser ini.';render();}catch(e){msg.textContent='Gagal menyimpan informasi. Penyimpanan browser mungkin penuh.';}});
- $('clearHaulTreasurer')?.addEventListener('click',()=>{if(!admin)return;if(!confirm('Kosongkan seluruh informasi bendahara dan rekening Haul?'))return;localStorage.removeItem(TREASURER_KEY);fillTreasurerForm();const msg=$('haulTreasurerMessage');msg.classList.remove('hidden');msg.textContent='Informasi bendahara dan rekening telah dikosongkan.';render();});
- document.addEventListener('click',e=>{
-  const v=e.target.closest('[data-haul-verify]');if(v){if(!admin)return;const rows=get(),r=rows.find(x=>x.id===v.dataset.haulVerify);if(!r)return;if(!confirm('Pastikan mutasi rekening/setoran telah diperiksa dan dana benar-benar diterima. Konfirmasi transaksi ini?'))return;r.status='verified';r.verifiedAt=Date.now();r.verifiedBy='Admin/Bendahara lokal';set(rows);render();return;}
-  const d=e.target.closest('[data-haul-delete]');if(d){if(!admin)return;if(!confirm('Hapus laporan iuran ini dari log lokal?'))return;set(get().filter(x=>x.id!==d.dataset.haulDelete));render();}
- });
- $('refreshHaulLog')?.addEventListener('click',render);
- $('exportHaulCsv')?.addEventListener('click',()=>{if(!admin){alert('Masuk sebagai admin/bendahara untuk mengunduh log.');return;}const rows=get();const cols=['id','name','code','amount','date','method','proof','note','status','createdAt','verifiedAt'];const csv=[cols.join(','),...rows.map(x=>cols.map(k=>'"'+String(x[k]??'').replace(/"/g,'""')+'"').join(','))].join('\n');const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8;'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='log-iuran-haul-mama-odi.csv';a.click();URL.revokeObjectURL(url);});
- document.addEventListener('click',e=>{if(e.target.closest('[data-page="haul"]'))setTimeout(render,0);});render();
-})();
-</script>
+
 
 <footer>Arsip Digital Kulawarga Bani Ilyas · Limbangan, Garut · Rarancang awal pikeun dimekarkeun babarengan ku kulawarga</footer>
 <script>
 const navButtons=document.querySelectorAll('nav button');
-const pageIds=['home','profil','add','archive','pesantren','ziarah','umkm','library','calendar','donasi','haul','guide','nasab','kartu','ngaji','artikel','tautan','hubungan','waris','zis','surat','verifikasi'];
+const pageIds=['home','profil','add','archive','pesantren','ziarah','umkm','library','guide','nasab','kartu','ngaji','artikel','tautan','hubungan','waris','surat','verifikasi'];
 let __dariRiwayat=false;
 const __halAwal=(document.querySelector('nav button.active')||navButtons[0]||{dataset:{}}).dataset.page||'home';
 try{history.replaceState({p:__halAwal},'');}catch(e){}
@@ -1836,39 +1615,6 @@ document.getElementById('submitBook')?.addEventListener('click',()=>{
  localStoreSet('baniilyas_book_proposals',a);
  msg.classList.remove('hidden');msg.textContent='Usulan kitab tercatat di browser ini. File dan hak distribusi harus diperiksa admin sebelum masuk koleksi resmi.';
  ['bTitle','bAuthor','bSource','bFile'].forEach(id=>document.getElementById(id).value='');
-});
-// Simple online-calendar prototype with local month navigation.
-let calDate=new Date();let calSelected=null;
-function renderCalendar(){
- const y=calDate.getFullYear(),m=calDate.getMonth(),first=new Date(y,m,1),last=new Date(y,m+1,0);
- document.getElementById('calendarTitle').textContent=first.toLocaleDateString('id-ID',{month:'long',year:'numeric'});
- const names=['Min','Sen','Sel','Rab','Kam','Jum','Sab'];
- let s=names.map(n=>`<div class="calendar-day head">${n}</div>`).join('');
- for(let i=0;i<first.getDay();i++)s+='<div></div>';
- for(let d=1;d<=last.getDate();d++){const key=`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;s+=`<button class="calendar-day ${calSelected===key?'today':''}" data-calday="${key}" type="button">${d}</button>`;}
- document.getElementById('calendarGrid').innerHTML=s;
- document.querySelectorAll('[data-calday]').forEach(b=>b.addEventListener('click',()=>{calSelected=b.dataset.calday;document.getElementById('calendarEvents').textContent='Tanggal dipilih: '+calSelected+'. Agenda akan ditampilkan setelah admin menambahkan dan mengesahkannya.';renderCalendar();}));
-}
-document.getElementById('prevMonth')?.addEventListener('click',()=>{calDate.setMonth(calDate.getMonth()-1);renderCalendar()});
-document.getElementById('nextMonth')?.addEventListener('click',()=>{calDate.setMonth(calDate.getMonth()+1);renderCalendar()});
-document.getElementById('requestCalendar')?.addEventListener('click',()=>{
- const name=calName.value.trim(),phone=calPhone.value.trim(),year=calYear.value,type=calType.value;
- if(!name||!phone){alert('Isi nama dan nomor WhatsApp.');return;}
- const msg=`Permintaan PDF Kalender Bani Ilyas%0ANama: ${encodeURIComponent(name)}%0ANomor WA: ${encodeURIComponent(phone)}%0ATahun: ${encodeURIComponent(year)}%0AJenis: ${encodeURIComponent(type)}`;
- window.open('https://wa.me/6282117034277?text='+msg,'_blank','noopener');
-});
-// Donation request: creates a local draft invoice reference and WhatsApp admin message.
-// Payment confirmation and automatic donor invoice require server-side integration.
-document.getElementById('createDonation')?.addEventListener('click',()=>{
- const name=dName.value.trim(),phone=dPhone.value.trim(),amount=Number(dAmount.value),purpose=dPurpose.value,note=dNote.value.trim();
- const result=document.getElementById('donationResult'),actions=document.getElementById('donationActions');
- if(!name||!phone||!Number.isFinite(amount)||amount<1000){result.classList.remove('hidden');result.textContent='Lengkapi nama, nomor WhatsApp, dan nominal minimal Rp1.000.';return;}
- const ref='BIL-'+Date.now().toString().slice(-8);
- const rupiah=new Intl.NumberFormat('id-ID').format(amount);
- result.classList.remove('hidden');result.innerHTML=`<b>Rincian Donasi (draft)</b><br>Nomor referensi: ${ref}<br>Donatur: ${esc(name)}<br>Nominal: Rp${rupiah}<br>Peruntukan: ${esc(purpose)}<br><small>Ini bukan bukti pembayaran atau kuitansi lunas.</small>`;
- const message=`Pemberitahuan rencana donasi Bani Ilyas%0ARef: ${ref}%0ANama: ${encodeURIComponent(name)}%0ANomor WA: ${encodeURIComponent(phone)}%0ANominal: Rp${rupiah}%0APeruntukan: ${encodeURIComponent(purpose)}%0APesan: ${encodeURIComponent(note)}`;
- actions.classList.remove('hidden');
- actions.innerHTML=`<a class="donate-link" target="_blank" rel="noopener" href="https://wa.me/6282117034277?text=${message}">Kirim pemberitahuan ke WA Admin</a>`;
 });
 </script>
 
@@ -2957,7 +2703,7 @@ const API_READY=API_URL.indexOf('https://script.google.com/')===0;
  /* ---------- verifikasi admin ---------- */
  (function(){const sec=$('verifikasi');if(!sec)return;
   const p=document.createElement('div');p.className='panel';p.id='krPanel';
-  p.innerHTML='<div class="panelhead"><h3>Verifikasi Kiriman Fitur</h3><span class="pill">KHUSUS ADMIN</span></div><p class="note">Pesantren, UMKM, kitab, foto/video, agenda, donasi, iuran haul, dan chat yang dikirim anggota. Pilih <b>Setujui</b> agar tampil di website, atau <b>Tolak</b>. Gunakan kata sandi Admin di atas.</p><button class="primary" type="button" id="krMuat">Muat Kiriman</button><div class="note" id="krMsg" role="status" style="margin-top:10px"></div><div id="krMenunggu"></div><h4 style="margin:18px 0 4px">Sudah tampil di website</h4><div id="krTerbit"></div><h4 style="margin:18px 0 4px">Terbitkan langsung oleh admin</h4><p class="note">Untuk memasang informasi rekening yang tampil di halaman Iuran Haul dan Donasi.</p><div class="formgrid"><div class="field"><label for="krInfoKey">Informasi</label><select id="krInfoKey"><option value="haul-rekening">Rekening iuran Haul (bendahara)</option><option value="hosting-rekening">Rekening donasi operasional website</option><option value="zis-rekening">Rekening zakat, infaq &amp; shodaqoh</option><option value="zis-penyaluran">Laporan penyaluran zakat, infaq &amp; shodaqoh</option><option value="harga-emas">Harga emas per gram (angka saja, Rp)</option><option value="harga-perak">Harga perak per gram (angka saja, Rp)</option><option value="harga-beras">Harga beras per kg (angka saja, Rp)</option></select></div><div class="field" style="grid-column:1/-1"><label for="krInfoText">Isi (boleh beberapa baris)</label><textarea id="krInfoText" placeholder="Bendahara: ...&#10;Bank: ...&#10;No. rekening: ...&#10;Atas nama: ..."></textarea></div></div><button class="secondary" type="button" id="krInfoKirim" style="margin-top:10px">Terbitkan Informasi</button>';
+  p.innerHTML='<div class="panelhead"><h3>Verifikasi Kiriman Fitur</h3><span class="pill">KHUSUS ADMIN</span></div><p class="note">Pesantren, UMKM, kitab, foto/video, dan chat yang dikirim anggota. Pilih <b>Setujui</b> agar tampil di website, atau <b>Tolak</b>. Gunakan kata sandi Admin di atas.</p><button class="primary" type="button" id="krMuat">Muat Kiriman</button><div class="note" id="krMsg" role="status" style="margin-top:10px"></div><div id="krMenunggu"></div><h4 style="margin:18px 0 4px">Sudah tampil di website</h4><div id="krTerbit"></div>';
   const list=$('adminList');sec.insertBefore(p,list?list.nextSibling:null);
   const token=()=>($('adminToken')?$('adminToken').value:'');
   const msg=(t,ok)=>{const m=$('krMsg');m.textContent=t;m.style.color=ok===false?'#a33':'';};
@@ -2991,8 +2737,6 @@ const API_READY=API_URL.indexOf('https://script.google.com/')===0;
    catch(e){msg(e.message,false);}}
   $('krMuat').addEventListener('click',muatAdmin);
   const al=$('adminLoad');if(al)al.addEventListener('click',()=>{if(token())muatAdmin();});
-  $('krInfoKirim').addEventListener('click',async()=>{const text=($('krInfoText').value||'').trim();if(!text){msg('Isi informasi terlebih dahulu.',false);return;}
-   try{const r=await api({action:'kirimanTerbitkan',token:token(),jenis:'info',data:{key:$('krInfoKey').value,text}});msg(r.pesan);$('krInfoText').value='';await muatAdmin();window.__muatTerbit&&window.__muatTerbit(true);}catch(e){msg(e.message,false);}});
  })();
 })();
 </script>
@@ -4638,126 +4382,7 @@ nav button[data-page="verifikasi"] .titik-merah{position:absolute;top:-7px;right
 .ws-tdk{margin:0;padding-left:20px;line-height:1.6;font-size:14px}
 @media(max-width:700px){.ws-hasil thead{display:none}.ws-hasil tr{display:block;border:1px solid #e5dcc8;border-radius:10px;margin:8px 0;background:#fffdf6}.ws-hasil td{display:flex;justify-content:space-between;gap:12px;border:0;padding:5px 12px}.ws-hasil td:before{content:attr(data-l);color:#7a5f1f;font-size:12px;flex:none}.ws-hasil td.ws-dasar{display:block}.ws-hasil td.ws-dasar:before{content:'Dasar: ';font-weight:600}}
 .ws-det{border:1px solid #e5dcc8;border-radius:12px;background:#fffdf6;margin:8px 0;padding:0 14px}.ws-det summary{cursor:pointer;font-weight:700;color:#1d4a38;padding:11px 0}.ws-det p{margin:8px 0 10px;line-height:1.6;font-size:14.5px}</style>
-<script>
-(function(){
- const $=id=>document.getElementById(id);
- const esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
- const NISAB_EMAS=85,NISAB_PERAK=595,TARIF=0.025;
- function hitungZakat(j,v){
-  v=v||{};const n=k=>Math.max(0,Number(v[k])||0);const hasil={jenis:j,wajib:false,zakat:0,satuan:'rp',nisab:0,dasar:0,alasan:'',catatan:[]};
-  const he=n('hargaEmas');
-  if(['maal','penghasilan','dagang'].indexOf(j)>=0&&!he){hasil.galat='Isi harga emas per gram terlebih dahulu (nisab dihitung dari 85 gram emas).';return hasil;}
-  if(j==='maal'){
-   const dasar=Math.max(0,n('harta')-n('utang'));hasil.dasar=dasar;hasil.nisab=NISAB_EMAS*he;
-   if(dasar<hasil.nisab)hasil.alasan='Harta bersih belum mencapai nisab (setara 85 gram emas).';
-   else if(!v.haul)hasil.alasan='Harta sudah mencapai nisab, tetapi belum genap satu tahun (haul). Zakat wajib setelah genap satu tahun.';
-   else{hasil.wajib=true;hasil.zakat=dasar*TARIF;hasil.alasan='Harta bersih mencapai nisab dan sudah genap satu tahun: zakat 2,5%.';}
-   hasil.catatan.push('Harta yang dihitung: uang tunai, tabungan, deposito, surat berharga, dan piutang yang pasti dibayar, dikurangi utang yang jatuh tempo.');
-  }else if(j==='penghasilan'){
-   const dasar=Math.max(0,n('gaji')-n('kurang'));hasil.dasar=dasar;hasil.nisab=NISAB_EMAS*he/12;hasil.nisabTahun=NISAB_EMAS*he;
-   if(dasar<hasil.nisab)hasil.alasan='Penghasilan bulan ini belum mencapai nisab bulanan (nisab setahun setara 85 gram emas, dibagi 12).';
-   else{hasil.wajib=true;hasil.zakat=dasar*TARIF;hasil.alasan='Penghasilan bulanan mencapai nisab: zakat 2,5% dari penghasilan.';}
-   hasil.catatan.push('Fatwa MUI No. 3 Tahun 2003 membolehkan zakat penghasilan dibayar saat menerima penghasilan. Dalam kitab Syafi‘i klasik, harta penghasilan dihitung seperti zakat maal (nisab 85 gram emas dan haul satu tahun); membayar lebih awal (ta‘jil) tetap sah bila hartanya akan mencapai nisab.');
-  }else if(j==='emas'){
-   const hp=n('hargaPerak'),ge=n('gramEmas'),gp=n('gramPerak');let tot=0,ada=false;const rinci=[];
-   if(v.perhiasan){hasil.alasan='Perhiasan yang halal dan dipakai wajar sehari-hari tidak wajib dizakati menurut mazhab Syafi‘i.';}
-   else if(!v.haul){hasil.alasan='Belum genap satu tahun (haul). Zakat wajib setelah genap satu tahun.';}
-   else{
-    if(ge>0){if(!he){hasil.galat='Isi harga emas per gram.';return hasil;}if(ge>=NISAB_EMAS){tot+=ge*he*TARIF;ada=true;rinci.push('Emas '+ge+' gram mencapai nisab 85 gram');}else rinci.push('Emas '+ge+' gram belum mencapai nisab 85 gram');}
-    if(gp>0){if(!hp){hasil.galat='Isi harga perak per gram.';return hasil;}if(gp>=NISAB_PERAK){tot+=gp*hp*TARIF;ada=true;rinci.push('Perak '+gp+' gram mencapai nisab 595 gram');}else rinci.push('Perak '+gp+' gram belum mencapai nisab 595 gram');}
-    hasil.wajib=ada;hasil.zakat=tot;hasil.alasan=rinci.join('; ')+'.';hasil.dasar=ge*he+gp*hp;
-   }
-   hasil.nisab=NISAB_EMAS;hasil.satuanNisab='gram emas';
-   hasil.catatan.push('Menurut mazhab Syafi‘i, emas dan perak tidak digabung: masing-masing harus mencapai nisabnya sendiri (emas 85 gram, perak 595 gram).');
-  }else if(j==='dagang'){
-   const dasar=Math.max(0,n('modal')+n('kas')+n('piutang')-n('utang'));hasil.dasar=dasar;hasil.nisab=NISAB_EMAS*he;
-   if(dasar<hasil.nisab)hasil.alasan='Harta dagang bersih belum mencapai nisab (setara 85 gram emas).';
-   else if(!v.haul)hasil.alasan='Sudah mencapai nisab, tetapi belum genap satu tahun sejak usaha dimulai. Zakat wajib setelah genap satu tahun.';
-   else{hasil.wajib=true;hasil.zakat=dasar*TARIF;hasil.alasan='Harta dagang bersih mencapai nisab dan genap satu tahun: zakat 2,5%.';}
-   hasil.catatan.push('Harta dagang: nilai barang dagangan pada akhir tahun, uang kas, dan piutang yang pasti dibayar, dikurangi utang yang jatuh tempo.');
-  }else if(j==='tani'){
-   const kg=n('hasil'),nis=n('nisab')||653;hasil.satuan='kg';hasil.nisab=nis;hasil.dasar=kg;
-   const tarif=v.air==='biaya'?0.05:v.air==='campur'?0.075:0.10;hasil.tarif=tarif;
-   if(kg<nis)hasil.alasan='Hasil panen belum mencapai nisab '+nis+' kg.';
-   else{hasil.wajib=true;hasil.zakat=kg*tarif;hasil.alasan='Hasil panen mencapai nisab '+nis+' kg: zakat '+(tarif*100).toString().replace('.',',')+'% dari hasil panen.';}
-   hasil.catatan.push('Zakat pertanian wajib setiap kali panen (tanpa haul), dihitung dari hasil panen. Tarif 10% bila diairi hujan/air alami tanpa biaya, 5% bila diairi dengan biaya, 7,5% bila gabungan. Nisab 5 wasaq setara kira-kira 653 kg gabah kering giling (angka umum yang dipakai lembaga zakat di Indonesia); boleh diubah sesuai rujukan guru Anda.');
-  }else if(j==='fitrah'){
-   const jiwa=n('jiwa'),kg=n('kg')||2.5;hasil.satuan='kg';hasil.dasar=jiwa;hasil.wajib=jiwa>0;hasil.zakat=jiwa*kg;
-   hasil.alasan=jiwa>0?jiwa+' jiwa × '+String(kg).replace('.',',')+' kg beras per jiwa.':'Isi jumlah jiwa yang ditanggung.';
-   hasil.catatan.push('Zakat fitrah wajib bagi setiap muslim (termasuk anak dan bayi yang lahir sebelum terbenam matahari akhir Ramadan) yang memiliki kelebihan makanan pada malam dan hari Idul Fitri, dan ditanggung oleh pemberi nafkah. Ukurannya satu sha‘, kira-kira 2,5 kg beras (sebagian merujuk 2,7 kg demi kehati-hatian).');
-   hasil.catatan.push('Menurut mazhab Syafi‘i, fitrah dibayar dengan makanan pokok (beras) yang ada di negeri tempat tinggal, bukan dengan uang. Nilai rupiah di bawah hanya perkiraan bila disalurkan melalui amil yang menukarkannya.');
-  }
-  return hasil;
- }
 
- window.__zakat={hitungZakat};
- const rp=x=>'Rp '+Math.round(x).toLocaleString('id-ID');
- const angka=v=>{const t=String(v||'').replace(/\./g,'').replace(',','.').replace(/[^0-9.]/g,'');const x=parseFloat(t);return isFinite(x)?x:0;};
- const KIND={'zakat-maal':'Zakat Maal','zakat-penghasilan':'Zakat Penghasilan','zakat-emas':'Zakat Emas & Perak','zakat-perdagangan':'Zakat Perdagangan','zakat-pertanian':'Zakat Pertanian','zakat-fitrah':'Zakat Fitrah','infaq':'Infaq','shodaqoh':'Shodaqoh'};
- const KIND_DARI={maal:'zakat-maal',penghasilan:'zakat-penghasilan',emas:'zakat-emas',dagang:'zakat-perdagangan',tani:'zakat-pertanian',fitrah:'zakat-fitrah'};
- const F={
-  maal:[['harta','Total harta (uang, tabungan, deposito, dll.) (Rp)','rp'],['utang','Utang yang jatuh tempo (Rp)','rp'],['haul','Harta sudah dimiliki genap satu tahun (haul)','cek',1]],
-  penghasilan:[['gaji','Penghasilan per bulan (gaji, honor, usaha) (Rp)','rp'],['kurang','Kebutuhan pokok dan cicilan yang dikurangkan, bila ada (Rp, opsional)','rp']],
-  emas:[['gramEmas','Emas yang disimpan (gram)','num'],['gramPerak','Perak yang disimpan (gram)','num'],['hargaPerak','Harga perak per gram (Rp, bila punya perak)','rp'],['perhiasan','Semuanya perhiasan yang dipakai wajar sehari-hari','cek',0],['haul','Sudah dimiliki genap satu tahun (haul)','cek',1]],
-  dagang:[['modal','Nilai barang dagangan (Rp)','rp'],['kas','Uang kas usaha (Rp)','rp'],['piutang','Piutang yang pasti dibayar (Rp)','rp'],['utang','Utang usaha yang jatuh tempo (Rp)','rp'],['haul','Usaha sudah berjalan genap satu tahun (haul)','cek',1]],
-  tani:[['hasil','Hasil panen (kg gabah kering giling / bahan pokok)','num'],['nisab','Nisab (kg), boleh diubah','num',653],['air','Pengairan','pil',[['hujan','Hujan / air alami (10%)'],['biaya','Berbiaya, misalnya pompa atau irigasi (5%)'],['campur','Gabungan keduanya (7,5%)']]]],
-  fitrah:[['jiwa','Jumlah jiwa yang ditanggung','num'],['kg','Beras per jiwa (kg)','num',2.5],['hargaBeras','Harga beras per kg (Rp, untuk perkiraan nilai)','rp']]};
- function bangun(){
-  const j=$('zkJenis').value;$('zkEmasBox').style.display=(j==='tani'||j==='fitrah')?'none':'';
-  $('zkForm').innerHTML=F[j].map(f=>{const id='zk_'+f[0];
-   if(f[2]==='cek')return '<div class="field" style="grid-column:1/-1"><label class="ws-cek"><input type="checkbox" id="'+id+'" data-f="'+f[0]+'"'+(f[3]?' checked':'')+'> '+esc(f[1])+'</label></div>';
-   if(f[2]==='pil')return '<div class="field"><label for="'+id+'">'+esc(f[1])+'</label><select id="'+id+'" data-f="'+f[0]+'">'+f[3].map(o=>'<option value="'+o[0]+'">'+esc(o[1])+'</option>').join('')+'</select></div>';
-   return '<div class="field"><label for="'+id+'">'+esc(f[1])+'</label><input id="'+id+'" data-f="'+f[0]+'" data-t="'+f[2]+'" inputmode="decimal" value="'+(f[3]!==undefined?String(f[3]).replace('.',','):'')+'"></div>';}).join('');
-  $('zkHasil').innerHTML='';$('zkMsg').classList.add('hidden');
- }
- function nilai(){const v={};document.querySelectorAll('#zkForm [data-f]').forEach(e=>{const k=e.dataset.f;v[k]=e.type==='checkbox'?e.checked:(e.tagName==='SELECT'?e.value:angka(e.value));});v.hargaEmas=angka($('zkEmas').value);return v;}
- let terakhir=null;
- function hitung(){
-  const m=$('zkMsg');m.classList.add('hidden');$('zkHasil').innerHTML='';
-  const j=$('zkJenis').value,v=nilai();const r=hitungZakat(j,v);
-  if(r.galat){m.classList.remove('hidden');m.style.color='#a33';m.textContent=r.galat;return;}
-  terakhir={j,r,v};
-  let tot='';
-  if(r.wajib){
-   if(r.satuan==='kg'){tot='<div class="zk-angka">'+r.zakat.toLocaleString('id-ID',{maximumFractionDigits:2})+' kg</div>';if(j==='fitrah'&&v.hargaBeras)tot+='<div class="note">Perkiraan nilai: '+rp(r.zakat*v.hargaBeras)+' (bila disalurkan melalui amil)</div>';}
-   else tot='<div class="zk-angka">'+rp(r.zakat)+'</div>';
-  }
-  let html='<div class="zk-hasil '+(r.wajib?'wajib':'belum')+'"><b>'+(r.wajib?(j==='fitrah'?'Zakat fitrah yang dikeluarkan':'Zakat yang wajib dikeluarkan'):'Belum wajib zakat')+'</b>'+tot+'<p>'+esc(r.alasan)+'</p>'
-   +(r.nisab&&j!=='fitrah'?'<p class="note">Nisab: '+(r.satuan==='kg'?r.nisab+' kg':j==='emas'?'emas 85 gram, perak 595 gram':rp(r.nisab)+(j==='penghasilan'?' per bulan (setahun '+rp(r.nisabTahun)+')':''))+(j!=='tani'&&j!=='emas'&&r.dasar?' \u00B7 Harta yang dihitung: '+rp(r.dasar):'')+'</p>':'')+'</div>';
-  if(!r.wajib&&j!=='fitrah')html+='<p class="note">Meski belum wajib, tetap dianjurkan berinfaq dan bersedekah sesuai kemampuan.</p>';
-  if(r.catatan.length)html+='<ul class="ws-tdk">'+r.catatan.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>';
-  if(r.wajib)html+='<button type="button" class="secondary" id="zkLanjut" style="margin-top:10px">Lanjut ke konfirmasi pembayaran</button>';
-  $('zkHasil').innerHTML=html;
-  const lj=$('zkLanjut');if(lj)lj.addEventListener('click',()=>{$('zsKind').value=KIND_DARI[j];const nom=r.satuan==='kg'?(j==='fitrah'&&v.hargaBeras?r.zakat*v.hargaBeras:0):r.zakat;$('zsAmount').value=nom?Math.round(nom).toLocaleString('id-ID'):'';$('zsKind').scrollIntoView({behavior:'smooth',block:'center'});});
- }
- /* data publik */
- const T=()=>window.__terbit||{};
- function tampil(){
-  const t=T(),info=t.info||{},list=(t.zis||[]).slice().reverse();
-  if(info['harga-emas']&&!$('zkEmas').dataset.sentuh){const h=angka(info['harga-emas']);if(h){$('zkEmas').value=Math.round(h).toLocaleString('id-ID');$('zkEmasInfo').textContent='Harga dari pengurus; ubah bila perlu.';}}
-  const rek=info['zis-rekening'];$('zisRek').style.display=rek?'':'none';if(rek)$('zisRekIsi').innerHTML=esc(rek).replace(/\n/g,'<br>');
-  const sl=info['zis-penyaluran'];$('zisSalur').style.display=sl?'':'none';if(sl)$('zisSalurIsi').innerHTML=esc(sl).replace(/\n/g,'<br>');
-  $('zisDaftar').innerHTML=list.length?list.slice(0,80).map(x=>'<span class="zk-chip">'+esc(x.pengirim||'Hamba Allah')+'</span>').join(''):'<p class="note">Belum ada yang tercatat.</p>';
- }
- async function muat(){try{if(window.__muatTerbit)await window.__muatTerbit();}catch(e){}tampil();setTimeout(tampil,1800);}
- $('zkJenis').addEventListener('change',bangun);$('zkHitung').addEventListener('click',hitung);
- $('zkEmas').addEventListener('input',e=>{e.target.dataset.sentuh='1';const d=e.target.value.replace(/[^0-9]/g,'');e.target.value=d?Number(d).toLocaleString('id-ID'):'';});
- document.addEventListener('input',e=>{const t=e.target;if(t&&t.dataset&&t.dataset.t==='rp'){const d=t.value.replace(/[^0-9]/g,'');t.value=d?Number(d).toLocaleString('id-ID'):'';}});
- $('zsAmount').addEventListener('input',e=>{const d=e.target.value.replace(/[^0-9]/g,'');e.target.value=d?Number(d).toLocaleString('id-ID'):'';});
- try{$('zsDate').value=new Date(Date.now()+7*3600e3).toISOString().slice(0,10);}catch(e){}
- $('zsKirim').addEventListener('click',async()=>{
-  const m=$('zsMsg'),say=(t,ok)=>{m.classList.remove('hidden');m.textContent=t;m.style.color=ok===false?'#a33':'';};
-  const amount=angka($('zsAmount').value),nama=$('zsNama').value.trim(),wa=$('zsWa').value.trim();
-  if(!amount||amount<1){say('Isi nominal.',false);return;}if(!$('zsDate').value){say('Isi tanggal.',false);return;}if(!nama){say('Isi nama yang akan ditampilkan (boleh Hamba Allah).',false);return;}if(wa.replace(/\D/g,'').length<9){say('Isi nomor WhatsApp agar laporan dapat dikirim pengurus.',false);return;}
-  const b=$('zsKirim');b.disabled=true;say('Mengirim...');
-  try{const r=await window.BaniIlyasApi({action:'kirim',jenis:'zis',pengirim:window.rapikanNama?window.rapikanNama(nama):nama,kontak:wa,data:{kind:$('zsKind').value,amount:String(Math.round(amount)),date:$('zsDate').value,method:$('zsMethod').value.trim(),note:$('zsNote').value.trim()},website:''});
-   say((r.pesan||'Konfirmasi diterima dan menunggu verifikasi pengurus.')+' Jazakumullahu khairan.');$('zsAmount').value='';$('zsNote').value='';
-  }catch(e){say('Belum terkirim: '+e.message,false);}b.disabled=false;});
- const nb=document.querySelector('nav button[data-page="zis"]');if(nb)nb.addEventListener('click',muat);
- if(location.hash==='#zis'&&nb)setTimeout(()=>nb.click(),600);
- bangun();tampil();
-})();
-</script>
 <style>
 .zk-asnaf{margin:6px 0 10px;padding-left:22px;line-height:1.6;font-size:14.5px}
 .zk-hasil{margin-top:14px;border-radius:12px;padding:12px 16px;border:1px solid}
@@ -4984,7 +4609,7 @@ nav button[data-page="verifikasi"] .titik-merah{position:absolute;top:-7px;right
 #pwaLanding .pl-cara.on{display:block}
 
 </style>
-<div id="pwaLanding" role="dialog" aria-label="Pasang aplikasi Bani Ilyas"><div class="pl-box"><img src="icons/logo.png" alt="Logo Web Bani Ilyas"><h2>Pasang Aplikasi Bani Ilyas</h2><p>Buka silsilah, kalender, UMKM, kalkulator waris dan tahlil keluarga langsung dari layar utama HP.</p><a class="pl-big pl-apk" id="plApk" href="BaniIlyas.apk" download="BaniIlyas.apk">Unduh &amp; Pasang Aplikasi</a><p class="pl-kecil" id="plApkInfo">Setelah terunduh, ketuk berkasnya lalu pilih <b>Pasang</b>. Bila Android meminta izin <i>pasang dari sumber ini</i>, pilih <b>Izinkan</b>, lalu ketuk Pasang lagi.</p><button type="button" class="pl-big alt" id="plPasang">Atau pasang lewat Chrome</button><p id="plStatus" style="font-size:13px;color:#6b5b2c"></p><div class="pl-cara" id="plCara"></div><button type="button" class="pl-lanjut" id="plLanjut">Nanti saja, buka web</button></div></div>
+<div id="pwaLanding" role="dialog" aria-label="Pasang aplikasi Bani Ilyas"><div class="pl-box"><img src="icons/logo.png" alt="Logo Web Bani Ilyas"><h2>Pasang Aplikasi Bani Ilyas</h2><p>Buka silsilah, UMKM, kalkulator waris dan tahlil keluarga langsung dari layar utama HP.</p><a class="pl-big pl-apk" id="plApk" href="BaniIlyas.apk" download="BaniIlyas.apk">Unduh &amp; Pasang Aplikasi</a><p class="pl-kecil" id="plApkInfo">Setelah terunduh, ketuk berkasnya lalu pilih <b>Pasang</b>. Bila Android meminta izin <i>pasang dari sumber ini</i>, pilih <b>Izinkan</b>, lalu ketuk Pasang lagi.</p><button type="button" class="pl-big alt" id="plPasang">Atau pasang lewat Chrome</button><p id="plStatus" style="font-size:13px;color:#6b5b2c"></p><div class="pl-cara" id="plCara"></div><button type="button" class="pl-lanjut" id="plLanjut">Nanti saja, buka web</button></div></div>
 <div id="pwaPasang" role="dialog" aria-label="Pasang aplikasi"><img src="icons/icon-192.png" alt=""><span><b>Pasang di HP</b><br>Buka Bani Ilyas langsung dari layar utama, seperti aplikasi.</span><button type="button" class="pw-ya" id="pwaYa">Pasang</button><button type="button" class="pw-tdk" id="pwaTdk" aria-label="Tutup">Nanti</button></div>
 <script>
 (function(){
